@@ -8,6 +8,11 @@
             "mail" : "integration-enhet1@webcert.invalid.se",
             "telephoneNumber" : "0101234567890",
             "postalAddress" : "Integrationstorget 1",
+            "address": {
+                "address": "Integrationstorget 1",
+                "zipCode": "12345",
+                "city": "Storstaden"
+            },
             "postalCode" : "12345",
             "postalTown" : "Storstaden",
             "prescriptionCode" : "12345678",
@@ -18,6 +23,11 @@
             "mail" : "integration-enhet2@webcert.invalid.se",
             "telephoneNumber" : "0101234567890",
             "postalAddress" : "Ihopkopplarvägen 12",
+            "address": {
+                "address": "Ihopkopplarvägen 12",
+                "zipCode": "12345",
+                "city": "Storstaden"
+            },
             "postalCode" : "12345",
             "postalTown" : "Storstaden",
             "prescriptionCode" : "87654321",

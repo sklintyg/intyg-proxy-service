@@ -13,6 +13,11 @@
             "mail" : "enhet1@webcert.invalid.se",
             "telephoneNumber" : "0101234567890",
             "postalAddress" : "Storgatan 1",
+            "address": {
+                "address": "Storgatan 1",
+                "zipCode": "12345",
+                "city": "Småmåla"
+            },
             "postalCode" : "12345",
             "postalTown" : "Småmåla",
             "prescriptionCode" : "1234567890",
@@ -35,6 +40,11 @@
             "mail" : "enhet1@webcert.invalid.se",
             "telephoneNumber" : "0101234567890",
             "postalAddress" : "Storgatan 1",
+            "address": {
+                "address": "Storgatan 1",
+                "zipCode": "12345",
+                "city": "Småmåla"
+            },
             "postalCode" : "12345",
             "postalTown" : "Småmåla",
             "prescriptionCode" : "1234567890",
@@ -45,6 +55,11 @@
                     "mail" : "enhet1@webcert.invalid.se",
                     "telephoneNumber" : "0101234567890",
                     "postalAddress" : "Storgatan 1",
+                    "address": {
+                        "address": "Storgatan 1",
+                        "zipCode": "12345",
+                        "city": "Småmåla"
+                    },
                     "postalCode" : "12345",
                     "postalTown" : "Småmåla",
                     "prescriptionCode" : "1234567890"
@@ -58,6 +73,11 @@
             "mail" : "enhet1@webcert.invalid.se",
             "telephoneNumber" : "0101234567890",
             "postalAddress" : "Storgatan 1",
+            "address": {
+                "address": "Storgatan 1",
+                "zipCode": "12345",
+                "city": "Småmåla"
+            },
             "postalCode" : "12345",
             "postalTown" : "Småmåla",
             "prescriptionCode" : "1234567890",

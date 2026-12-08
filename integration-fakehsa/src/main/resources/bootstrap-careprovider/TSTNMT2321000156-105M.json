@@ -8,6 +8,11 @@
       "mail" : "enhet1@rehabstod.invalid.se",
       "telephoneNumber" : "0101234567890",
       "postalAddress" : "Lasarettsgatan 1",
+      "address": {
+        "address": "Lasarettsgatan 1",
+        "zipCode": "12345",
+        "city": "Testhult"
+      },
       "postalCode" : "12345",
       "postalTown" : "Testhult",
       "prescriptionCode" : "1234567890",
@@ -19,6 +24,11 @@
       "mail" : "enhet1@rehabstod.invalid.se",
       "telephoneNumber" : "0101234567890",
       "postalAddress" : "Lasarettsgatan 1",
+      "address": {
+        "address": "Lasarettsgatan 1",
+        "zipCode": "12345",
+        "city": "Testhult"
+      },
       "postalCode" : "12345",
       "postalTown" : "Testhult",
       "prescriptionCode" : "1234567890",
@@ -30,6 +40,11 @@
       "mail" : "enhet3@rehabstod.invalid.se",
       "telephoneNumber" : "0101234567890",
       "postalAddress" : "Lasarettsgatan 1",
+      "address": {
+        "address": "Lasarettsgatan 1",
+        "zipCode": "12345",
+        "city": "Testhult"
+      },
       "postalCode" : "12345",
       "postalTown" : "Testhult",
       "prescriptionCode" : "1234567890",

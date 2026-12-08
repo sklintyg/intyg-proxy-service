@@ -8,6 +8,11 @@
       "mail" : "enhet1@webcert.invalid.se",
       "telephoneNumber" : "0101234567890",
       "postalAddress" : "NMT gata 1",
+      "address": {
+        "address": "NMT gata 1",
+        "zipCode": "12345",
+        "city": "Testhult"
+      },
       "postalCode" : "12345",
       "postalTown" : "Testhult",
       "prescriptionCode" : "1234567890",
@@ -19,6 +24,11 @@
       "mail" : "enhet2@webcert.invalid.se",
       "telephoneNumber" : "0101112131415",
       "postalAddress" : "NMT gata 2",
+      "address": {
+        "address": "NMT gata 2",
+        "zipCode": "12345",
+        "city": "Testhult"
+      },
       "postalCode" : "12345",
       "postalTown" : "Testhult",
       "prescriptionCode" : "1234567890",
@@ -30,6 +40,11 @@
       "mail" : "enhet3@webcert.invalid.se",
       "telephoneNumber" : "0101112131416",
       "postalAddress" : "NMT gata 3",
+      "address": {
+        "address": "NMT gata 3",
+        "zipCode": "12345",
+        "city": "Testhult"
+      },
       "postalCode" : "12345",
       "postalTown" : "Testhult",
       "prescriptionCode" : "1234567890",
@@ -40,6 +55,11 @@
       "mail" : "enhet4@webcert.invalid.se",
       "telephoneNumber" : "0101234567890",
       "postalAddress" : "NMT gata 4",
+      "address": {
+        "address": "NMT gata 4",
+        "zipCode": "12345",
+        "city": "Testhult"
+      },
       "postalCode" : "12345",
       "postalTown" : "Testhult",
       "prescriptionCode" : "1234567890",

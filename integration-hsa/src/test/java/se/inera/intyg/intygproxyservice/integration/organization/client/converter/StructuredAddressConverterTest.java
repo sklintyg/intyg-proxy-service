@@ -127,7 +127,7 @@ class StructuredAddressConverterTest {
 
     @ParameterizedTest
     @NullAndEmptySource
-    void shouldReturnNullAddressWhenStreetIsMissing(String street) {
+    void shouldReturnDashWhenStreetIsMissing(String street) {
       final var type = mock(UnitType.class);
       final var structuredAddress = createStructuredPostalAddressType();
       structuredAddress.setStreet(street);
@@ -135,7 +135,7 @@ class StructuredAddressConverterTest {
 
       final var result = addressConverter.convertV5(type);
 
-      assertNull(result.address());
+      assertEquals("-", result.address());
     }
 
     @Test
@@ -289,13 +289,13 @@ class StructuredAddressConverterTest {
 
     @ParameterizedTest
     @NullAndEmptySource
-    void shouldReturnNullAddressWhenStreetIsMissing(String street) {
+    void shouldReturnDashWhenStreetIsMissing(String street) {
       final var structuredAddress = createV2StructuredPostalAddressType();
       structuredAddress.setStreet(street);
 
       final var result = addressConverter.convertV2(null, null, structuredAddress);
 
-      assertNull(result.address());
+      assertEquals("-", result.address());
     }
 
     @Test

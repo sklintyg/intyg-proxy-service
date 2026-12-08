@@ -8,6 +8,11 @@
             "mail" : "tandlakare-enhet1@webcert.invalid.se",
             "telephoneNumber" : "0101234567890",
             "postalAddress" : "Tandgatan 1",
+            "address": {
+                "address": "Tandgatan 1",
+                "zipCode": "12345",
+                "city": "Plombhult"
+            },
             "postalCode" : "12345",
             "postalTown" : "Plombhult",
             "prescriptionCode" : "1234567890",

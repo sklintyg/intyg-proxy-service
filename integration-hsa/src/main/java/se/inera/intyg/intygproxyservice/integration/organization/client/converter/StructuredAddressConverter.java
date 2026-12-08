@@ -79,7 +79,7 @@ public class StructuredAddressConverter {
       se.riv.infrastructure.directory.organization.v2.StructuredPostalAddressType
           structuredPostalAddress) {
     if (!StringUtils.hasText(structuredPostalAddress.getStreet())) {
-      return null;
+      return "-";
     }
 
     return Stream.of(
@@ -92,7 +92,7 @@ public class StructuredAddressConverter {
 
   private String convertAddressLineV5(StructuredPostalAddressType structuredPostalAddress) {
     if (!StringUtils.hasText(structuredPostalAddress.getStreet())) {
-      return null;
+      return "-";
     }
 
     return Stream.of(

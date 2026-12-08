@@ -8,6 +8,11 @@
       "mail": "enhet1@cambio.invalid.se",
       "telephoneNumber": "010567897",
       "postalAddress": "Cambio gata 1",
+      "address": {
+        "address": "Cambio gata 1",
+        "zipCode": "12345",
+        "city": "Cambiostad"
+      },
       "postalCode": "12345",
       "postalTown": "Cambiostad",
       "prescriptionCode": "2234567890",
@@ -19,6 +24,11 @@
           "mail": "enhet1@cambio.invalid.se",
           "telephoneNumber": "010567897",
           "postalAddress": "Cambio gata 1",
+          "address": {
+            "address": "Cambio gata 1",
+            "zipCode": "12345",
+            "city": "Cambiostad"
+          },
           "postalCode": "12345",
           "postalTown": "Cambiostad",
           "prescriptionCode": "1234567890"
@@ -29,6 +39,11 @@
           "mail": "enhet1@cambio.invalid.se",
           "telephoneNumber": "010567897",
           "postalAddress": "Cambio gata 1",
+          "address": {
+            "address": "Cambio gata 1",
+            "zipCode": "12345",
+            "city": "Cambiostad"
+          },
           "postalCode": "12345",
           "postalTown": "Cambiostad",
           "prescriptionCode": "1234567890"
@@ -41,6 +56,11 @@
       "mail": "enhet2@cambio.invalid.se",
       "telephoneNumber": "010111416",
       "postalAddress": "Cambio gata 2",
+      "address": {
+        "address": "Cambio gata 2",
+        "zipCode": "12345",
+        "city": "Cambiostad"
+      },
       "postalCode": "12345",
       "postalTown": "Cambiostad",
       "prescriptionCode": "2234567891",
